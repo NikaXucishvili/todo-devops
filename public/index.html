@@ -1,14 +1,29 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Todo App</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Todo List</h1>
-  <ul id="todo-list"></ul>
-  <input id="todo-input" placeholder="Add todo">
-  <button id="add-btn">Add</button>
-
+  <div class="container">
+    <h1>My Todo App</h1>
+    <div class="input-group">
+      <input id="todo-input" placeholder="Add a new task...">
+      <select id="priority-select">
+        <option value="High">High</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="Low">Low</option>
+      </select>
+      <button id="add-btn">Add</button>
+    </div>
+    <ul id="todo-list"></ul>
+    <div class="footer">
+      <span id="counter">0 tasks</span>
+    </div>
+  </div>
   <script src="app.js"></script>
 </body>
 </html>
