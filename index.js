@@ -1,6 +1,8 @@
 const express = require('express');
-const app = express();
-app.use(express.json());
+const app = express();              // Create the app first
+
+app.use(express.json());            // JSON middleware
+app.use(express.static('public'));  // Serve frontend from public folder
 
 let todos = [];
 let nextId = 1;

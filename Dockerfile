@@ -1,20 +1,20 @@
-# Use official Node.js image
-FROM node:22-alpine
+# Use Node.js LTS
+FROM node:20-alpine
 
 # Set working directory
 WORKDIR /app
 
-# Copy package files
+# Copy package.json first for caching
 COPY package*.json ./
 
 # Install dependencies
 RUN npm install
 
-# Copy app code
+# Copy the rest of the files including public folder
 COPY . .
 
 # Expose port
 EXPOSE 3000
 
-# Start the app
+# Run the backend
 CMD ["node", "index.js"]
